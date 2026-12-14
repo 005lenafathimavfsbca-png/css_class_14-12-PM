@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    text-align: center;
+}
+
+.sports-menu {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: navy;
+    padding: 15px;
+}
+
+.sports-menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.match-board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.event {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    .sports-menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .match-board {
+        grid-template-columns: 1fr;
+    }
+}

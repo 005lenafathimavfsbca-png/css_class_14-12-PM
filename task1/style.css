@@ -1,0 +1,47 @@
+body {
+    background-color: #202030;
+    color: white;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    margin: 0;
+}
+
+header {
+    background-color: #454565;
+    text-align: center;
+    padding: 20px;
+}
+
+main {
+    padding: 25px;
+}
+
+h2 {
+    color: yellow;
+}
+
+h3 {
+    color: orange;
+    margin-bottom: 5px;
+}
+
+p {
+    color: lightblue;
+    margin-top: 5px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: orange;
+}
+
+footer {
+    background-color: #454565;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
